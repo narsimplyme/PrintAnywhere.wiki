@@ -1,4 +1,4 @@
-# api/auth/login
+# api/auth/signin
 
 #### type: Post
 
