@@ -1,4 +1,4 @@
-# api/users/{userName}
+# api/users/{userId}
 
 #### type: Get
 
