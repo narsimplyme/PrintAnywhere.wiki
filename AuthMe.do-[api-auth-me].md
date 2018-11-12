@@ -7,7 +7,7 @@
   - header
 
     ```
-    x-access-token: "..."
+    x-access-token: "..." // 사용자 JWT 토큰
     ```
 
   - body
