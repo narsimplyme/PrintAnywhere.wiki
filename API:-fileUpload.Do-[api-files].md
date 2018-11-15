@@ -1,4 +1,4 @@
-# api/files
+# api/files/{fileId}
 
 #### type: Post
 
@@ -12,7 +12,13 @@
 
   - body
 
-    - multipart/form-data
+    ```
+    multipart-formdata
+    - fileStream
+    - fileName
+    - fileSize
+    - fileExtension
+    ```
 
 - #### Response
 
