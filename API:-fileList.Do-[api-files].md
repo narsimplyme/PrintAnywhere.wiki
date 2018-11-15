@@ -25,7 +25,7 @@
       "success": true, // 성공 여부 bool
       "message": null, // 에러 발생시 메시지
       "errors": null, // 에러 코드
-      "data": [
+      "fileData": [
           {
               "fileId": "...", // 파일 Id
               "fileName": "...", // 파일 이름
