@@ -14,13 +14,14 @@
 
     ```
     {
-        "userPw": "...", // 현재 사용자 비밀번호 (hash 여부 선택)
+        "userId": "...", // 현재 사용자 아이디
+        "userPw": "...", // 현재 사용자 비밀번호
         "userName": "...", // 사용자 이름
         "userNickName": "...", // 사용자 별명 (Null 여부 선택)
         "userMail": "...", // 사용자 이메일
         "userPhoneNumber": "...", // 사용자 휴대폰 번호
-        "userNewPw": "...", // 새로운 사용자 비밀번호 (hash 여부 선택)
-        "userNewPwConfirm": "..." // 새로운 사용자 비밀번호 확인 (hash 여부 선택)
+        "userNewPw": "...", // 새로운 사용자 비밀번호
+        "userNewPwConfirm": "..." // 새로운 사용자 비밀번호 확인
     }
     ```
 
@@ -38,4 +39,3 @@
 - ( message, error ) 
 
   ex) "비밀번호가 틀립니다.", -1 / "새로운 비밀번호가 다릅니다.", -2
-
