@@ -29,7 +29,7 @@ UPDATE `xdkyu02`.`user` SET `user_name` = 'lsh1', `user_mail` = 'lsh@naver.com',
 
 
 
-
+****
 - editmemo
 
-앞에 xdkyu02 안붙여도 알아서 매핑됨!
+앞에 xdkyu02 안붙여도 알아서 매핑됨!, 그리구 예시값을 넣는대신 ?로 바꿔줄 수 있을까
