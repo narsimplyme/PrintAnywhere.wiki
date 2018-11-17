@@ -26,3 +26,10 @@ UPDATE `xdkyu02`.`user` SET `user_pw` = '1234' WHERE (`user_id` = 'lsh');
 // 회원 정보 수정 (사용자 이름은 빼도 될 듯)
 UPDATE `xdkyu02`.`user` SET `user_name` = 'lsh1', `user_mail` = 'lsh@naver.com', `user_nickname` = 'lsh1', `user_phoneNumber` = '010-0000-0000' WHERE (`user_id` = 'lsh');
 
+
+
+
+
+- editmemo
+
+앞에 xdkyu02 안붙여도 알아서 매핑됨!
