@@ -1,6 +1,6 @@
 # api/users/{userId}
 
-#### type: Update
+#### type: Put
 
 - #### Request
 
