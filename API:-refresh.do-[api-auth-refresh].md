@@ -31,4 +31,4 @@
 
 - editmemo
   
-  단순히 토큰값 refresh만을 위해 존재하는 api인가??
+  TTL reFresh
