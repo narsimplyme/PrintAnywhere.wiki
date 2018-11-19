@@ -1,5 +1,5 @@
 파일 추가
-INSERT INTO file(file_hash, file_name, file_type, user_id) VALUES ('1', '1', 1, 'lsh');
+INSERT INTO file(file_hash, file_name, file_type, user_id) VALUES (#{fileHash}, #{fileName}, #{fileType}, #{userId});
 
 업로드 된 파일 조회 
 SELECT * FROM `file` WHERE user_id = 'lsh';
