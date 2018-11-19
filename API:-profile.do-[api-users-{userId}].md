@@ -20,7 +20,7 @@
         "userNickName": "...", // 사용자 별명 (Null 여부 선택)
         "userMail": "...", // 사용자 이메일
         "userPhoneNumber": "...", // 사용자 휴대폰 번호
-        "userNewPw": "..." // 새로운 사용자 비밀번호
+        "userNewPw": "..." // 새로운 사용자 비밀번호 ( not required )
     }
     ```
 
