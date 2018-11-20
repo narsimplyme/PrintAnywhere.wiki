@@ -1,4 +1,4 @@
-`package com.capstone.util;
+`
 
 public class Constants {
 	/**정상적인 통신*/
@@ -28,8 +28,6 @@ public class Constants {
 	public final static String MSG_CODE_304 = "NO_UPDATE";
 	/**DELETE후 변경된 값이 없음*/
 	public final static String MSG_CODE_305 = "NO_DELETE";
-	
-	
 	/**INSERT ERROR*/
 	public final static String ERROR_CODE_1 = "ERROR_CODE_1";
 	/**SELECT ERROR*/
@@ -60,7 +58,5 @@ public class Constants {
 	public final static int DB_RES_CODE_8 = 8;
 	/**DB 오류*/
 	public final static int DB_RES_CODE_9 = 6;
-
-
 }
 `
