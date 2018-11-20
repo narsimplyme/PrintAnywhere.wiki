@@ -1,7 +1,7 @@
 `
 
     package com.capstone.util;
-public class Constants {
+    public class Constants {
 	/**정상적인 통신*/
 	public final static String MSG_CODE_200 = "OK";
 	/**INSERT ERROR*/
@@ -59,8 +59,6 @@ public class Constants {
 	public final static int DB_RES_CODE_8 = 8;
 	/**DB 오류*/
 	public final static int DB_RES_CODE_9 = 6;
-
-
-}
+    }
 
 `
