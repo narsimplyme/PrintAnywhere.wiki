@@ -1,5 +1,6 @@
 `
 
+
 public class Constants {
 	/**정상적인 통신*/
 	public final static String MSG_CODE_200 = "OK";
@@ -59,4 +60,6 @@ public class Constants {
 	/**DB 오류*/
 	public final static int DB_RES_CODE_9 = 6;
 }
+
+
 `
