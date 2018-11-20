@@ -1,7 +1,6 @@
 `
 
-package com.capstone.util;
-
+    package com.capstone.util;
 public class Constants {
 	/**정상적인 통신*/
 	public final static String MSG_CODE_200 = "OK";
