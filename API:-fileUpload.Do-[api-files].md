@@ -13,6 +13,7 @@
   - body
 
     ```
+    key(or name) value - uploadFile
     multipart-formdata
     - fileStream
     - fileName
