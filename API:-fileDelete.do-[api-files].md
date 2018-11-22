@@ -1,4 +1,4 @@
-# api/files/{fileId}
+# api
 
 #### type: Delete
 
@@ -11,6 +11,12 @@
     ```
 
   - body
+ 
+  ```
+  {
+    "fileId": //fileId
+  }
+  ```
 
 - #### Response
 
