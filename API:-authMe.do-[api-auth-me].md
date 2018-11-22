@@ -23,12 +23,16 @@
       "errors": null, // 에러 코드
       "token": token // 
       "data": {
-          "userId": "...", // 사용자 아이디
-          "userName": "...", // 사용자 이름
-          "userNickName": "...", // 사용자 별명
-          "userMail": "...", // 사용자 이메일
-          "userPhoneNumber": "...", // 사용자 휴대폰 번호
-          "userPoint": "..." // 사용자 포인트
+          "user":{ 
+              "userId": "...", // 사용자 아이디
+              "userName": "...", // 사용자 이름
+              "userNickName": "...", // 사용자 별명
+              "userMail": "...", // 사용자 이메일
+              "userPhoneNumber": "...", // 사용자 휴대폰 번호
+              "userPoint": "..." // 사용자 포인트
+           }
+          "token": //~~
+          "ttl":2018-11-22 12:32:11
       }
   }
   ```
