@@ -25,23 +25,24 @@
       "success": true, // 성공 여부 bool
       "message": null, // 에러 발생시 메시지
       "errors": null, // 에러 코드
-      "fileData": [
-          {
-              "fileId": "...", // 파일 Id
-              "fileName": "...", // 파일 이름
-              "fileType": "...", // 파일 확장자
-              "fileSize": "...", // 파일 사이즈
-              "fileUploadDate": "...", // 파일 업로드 날짜
-          },
-          {
-              "fileId": "...", // 파일 Id
-              "fileName": "...", // 파일 이름
-              "fileType": "...", // 파일 확장자
-              "fileSize": "...", // 파일 사이즈
-              "fileUploadDate": "...", // 파일 업로드 날짜
-          },
+      "data": {
+          "fileList": [
+              {
+                  "fileId": "...", // 파일 Id
+                  "fileName": "...", // 파일 이름
+                  "fileType": "...", // 파일 확장자
+                  "fileSize": "...", // 파일 사이즈
+                  "fileUploadDate": "...", // 파일 업로드 날짜
+              },
+              {
+                  "fileId": "...", // 파일 Id
+                  "fileName": "...", // 파일 이름
+                  "fileType": "...", // 파일 확장자
+                  "fileSize": "...", // 파일 사이즈
+                  "fileUploadDate": "...", // 파일 업로드 날짜
+              },
           // ... 개수는 sizeOfList 만큼
-      ]
+      }
   }
   ```
 
