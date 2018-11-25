@@ -14,7 +14,7 @@
 
   ```
  
-    "fileId": fileId value, // 성공 여부 bool
+    "fileId": fileId value // get방식으로 fileId값 넘겨주면 됨
  
   ```
 
