@@ -12,6 +12,12 @@
 
   - body
 
+  ```
+  {
+    "fileId": fileId value, // 성공 여부 bool
+  }
+  ```
+
 - #### Response
 
   ```
