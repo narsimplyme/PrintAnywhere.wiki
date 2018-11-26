@@ -13,10 +13,7 @@
   - body
 
     ```
-    {
-      "clientId" : //clientId filedelte에서 fileId주는 방식으로 주면됨, 참조키라 client테이블에 있는 번호로만 
-                   입력가능
-    }
+  
     ```
 
 - #### Response
@@ -27,7 +24,14 @@
       "message": null, // 에러 발생시 메시지
       "errors": null, // 에러 코드
       "token": token // 
-      "data": {  }
+      "data": {
+          "bookMarkList":[
+              { 
+              "clientId": "...", // 
+              "userId": "...", //           
+              } ....N개
+          ]
+      }
   }
   ```
 
