@@ -13,7 +13,7 @@
   - body
 
     ```
-    float latitude & float longitude
+    {clientId: //db에 등록된 clientid}
     ```
 
 - #### Response
