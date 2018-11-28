@@ -40,7 +40,7 @@
   ex) "잘못된 접근입니다." or "로그인이 필요한 서비스입니다.", -1
 
 
-- ( bookmark delete DB query 정상 작동함 user_id varchar, client_id int ) 
+- #### ( bookmark delete DB query 정상 작동함 user_id varchar, client_id int ) 
 
-DELETE FROM bookmark WHERE user_id = 'test' and client_id = 5;
+DELETE FROM bookmark WHERE user_id = #{userId} and client_id = #{clientId};
 COMMIT;
