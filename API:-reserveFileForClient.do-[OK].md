@@ -1,4 +1,4 @@
-#### type: POST
+#### type: GET
 
 - #### Request
 
@@ -20,7 +20,10 @@
       "success": true, // 성공 여부 bool
       "message": null, // 에러 발생시 메시지
       "errors": null, // 에러 코드
-      "data": "..." //
+      "data": {
+        "reserveList":[{
+            현재시간보다 늦은시간의 예약테이블 객체들...
+         }]
   }
   ```
 
