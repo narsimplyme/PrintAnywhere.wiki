@@ -1,6 +1,4 @@
-# api/users/{userId}
-
-#### type: Put
+#### type: POST
 
 - #### Request
 
@@ -28,7 +26,7 @@
       "success": true, // 성공 여부 bool
       "message": null, // 에러 발생시 메시지
       "errors": null, // 에러 코드
-      "data": "..." // 새로운 JWT
+      "data": "..." //
   }
   ```
 
